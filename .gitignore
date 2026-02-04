@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.virtualenv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Workout logs (personal data)
+workouts.json
+workout_log.json
+
+# Kivy / Buildozer
+.buildozer/
+bin/
+*.apk
+
+# Video files (can be large)
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# TTS cache
+espeak-data/
+
+# Test files
+test_*.py
+*_test.py

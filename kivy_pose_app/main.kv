@@ -1,0 +1,56 @@
+#:kivy 2.3.0
+
+<WorkoutScreen>:
+    orientation: "vertical"
+    padding: 16
+    spacing: 12
+
+    Spinner:
+        id: exercise_spinner
+        text: "Pushups"
+        values: ["Pushups", "Squats", "Pullups"]
+        size_hint_y: None
+        height: 48
+
+    BoxLayout:
+        size_hint_y: None
+        height: 48
+        spacing: 12
+        Button:
+            text: "Start Session"
+            on_press: root.start_session()
+        Button:
+            text: "Stop Session"
+            on_press: root.stop_session()
+
+    Label:
+        id: status_label
+        text: "Idle"
+        size_hint_y: None
+        height: 32
+
+    Image:
+        id: preview
+        allow_stretch: True
+        keep_ratio: True
+        size_hint_y: 0.65
+
+    BoxLayout:
+        size_hint_y: None
+        height: 60
+        spacing: 16
+        Label:
+            id: count_label
+            text: "Reps: 0"
+        Label:
+            id: percent_label
+            text: "Range: 0%"
+
+    Label:
+        id: feedback_label
+        text: "Feedback will appear here"
+        size_hint_y: None
+        height: 60
+        text_size: self.width, None
+        halign: "center"
+        valign: "middle"
